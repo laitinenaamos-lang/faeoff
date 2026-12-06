@@ -14,8 +14,8 @@ jobs:
           distribution: temurin
           java-version: '21'
           cache: maven
-      - run: mvn -B package
+      - run: mvn -B package -f Faceoff/pom.xml
       - uses: actions/upload-artifact@v4
         with:
           name: Faceoff-jar
-          path: target/*.jar
+          path: Faceoff/target/*.jar
