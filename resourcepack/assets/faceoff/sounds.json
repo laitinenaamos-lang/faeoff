@@ -1,0 +1,7 @@
+{
+  "music": {
+    "sounds": [
+      { "name": "faceoff:music", "stream": true }
+    ]
+  }
+}
