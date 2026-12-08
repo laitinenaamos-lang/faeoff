@@ -1,0 +1,6 @@
+name: ArtifactDeath
+version: 1.0.0
+main: com.artifactdeath.ArtifactDeathPlugin
+api-version: '1.21'
+description: Death rituals for the Totem of Life and Neptune's Trident - they are ripped out of the dying player and go to the killer.
+softdepend: [TotemOfLife, NeptunesTrident, TotemOfHolding, LivesReputation, HadesMedallion, CombatSystem]

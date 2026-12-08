@@ -1,0 +1,32 @@
+# All times are in ticks (20 ticks = 1 second), speeds in blocks per second.
+
+totem:
+  rip-interval-ticks: 20      # one totem rips out of the player every 1 second
+  rip-speed: 1.0              # blocks/second while flying out to the orbit
+  orbit-radius: 3.0           # blocks from the player
+  spin-up-ticks: 100          # time to speed the spin up from 0 to max-orbit-speed
+  max-orbit-speed: 4.0        # blocks/second along the orbit at the end of the spin-up
+  collapse-ticks: 100         # time the orbit shrinks until the totems are inside the player
+  collapse-min-radius: 0.3
+  collapse-max-omega: 18.0    # radians/second at the moment of the explosion
+  hover-ticks: 30             # how long the surviving totem hovers before gliding to the receiver
+  glide-speed: 2.0            # blocks/second the surviving totem glides at
+  glide-max-seconds: 30       # far-away receivers: speed is raised so it never takes longer than this
+
+trident:
+  pause-after-totem-ticks: 30 # only used when the victim had BOTH artifacts
+  bolt-gap-1-ticks: 20        # 1.0 s between bolt 1 and 2
+  bolt-gap-2-ticks: 14        # 0.7 s between bolt 2 and 3
+  bolt-gap-3-ticks: 10        # 0.5 s between bolt 3 and 4
+  finale-delay-ticks: 20      # pause between bolt 4 and the 10-bolt finale
+  finale-bolts: 10
+  rise-blocks: 22             # how high the trident flies up from the dead player
+  fall-height: 20             # how high above the receiver it re-appears before falling
+
+# Neptune's Trident rejects anyone who is not "chosen". When true, the receiver is
+# marked chosen through the console command  /choosetrident <player>  so the trident stays.
+auto-choose-trident-receiver: true
+
+# If an artifact holder dies WITHOUT a lethal damage event (e.g. /kill, setHealth(0) from another
+# plugin) the freeze ritual cannot run. The artifacts are still taken and sent to the receiver.
+fallback-use-animations: true
